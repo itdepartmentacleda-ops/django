@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<!-- Basic -->
+
+<head>
+  {% include 'freshshop/headerDesign.html'%}
+</head>
+
+<body>
+    <!-- Start Main Top -->
+        {% include 'freshshop/Topheader.html' %}     
+    <!-- End Main Top -->
+
+    <!-- Start Main Top -->
+       {% include 'freshshop/Navbar.html' %}     
+    <!-- End Main Top -->
+
+    <!-- Start All Title Box -->
+    <div class="all-title-box">
+        <div class="container">
+            <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h2 class="mb-3 font-weight-bold">About Us</h2>
+                <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center bg-transparent p-0 mb-0">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">About Us</li>
+                </ol>
+                </nav>
+            </div>
+            </div>
+        </div>
+    </div>
+    <!-- End All Title Box -->
+
+    <!-- Start About Page  -->
+      {% include 'freshshop/aboutdetail.html' %}     
+    <!-- End About Page -->
+
+
+    <!-- Start Footer  -->
+    {% include 'freshshop/Footer.html' %}  
+    <!-- End Footer  -->
+</body>
+
+</html>
