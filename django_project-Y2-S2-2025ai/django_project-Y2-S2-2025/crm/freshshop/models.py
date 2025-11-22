@@ -6,7 +6,8 @@ from ckeditor_uploader.fields import RichTextUploadingField
 class ImageType(models.Model): 
     ImageTypeName = models.CharField(max_length=200, null=True) 
     ImageTypeDate = models.DateTimeField(auto_now_add=True, null=True) 
-    def str(self):          
+
+    def __str__(self):          
         return f'{self.ImageTypeName}'
     
 class Image(models.Model): 
